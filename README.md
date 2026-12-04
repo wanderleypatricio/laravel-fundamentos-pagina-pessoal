@@ -1,4 +1,14 @@
-# TreinaWeb: curso ["Laravel - Fundamentos"](https://www.treinaweb.com.br/curso/laravel-fundamentos)
+# Página pessoal em Laravel
+
+Projeto de página pessoal baseado no curso Laravel Fundamentos da TreinaWeb.
+
+## Como explorar o projeto
+
+A configuração de dependências está em `composer.json`. Consulte `routes/`, `resources/` e `.env.example` para estudar a aplicação.
+
+Fork de [treinaweb/treinaweb-laravel-fundamentos](https://github.com/treinaweb/treinaweb-laravel-fundamentos).
+
+## Documentação original
 
 #### Lista de commits
 Aula | Video | Commit | Link 
@@ -23,4 +33,4 @@ Aula 08 | Atualizando o cliente no banco de dados | 23 - Atualizando usuário no
 Aula 08 | Excluindo cliente no banco de dados | 24 - Excluindo um cliente do banco de dados | [Download](https://github.com/treinaweb/treinaweb-laravel-fundamentos/archive/427ae0e4719d6e72d59b987fee7778e851a953cb.zip) 
 Aula 09 | Ajustando detalhes da aplicação | 25 - Definindo detalhes da aplicação | [Download](https://github.com/treinaweb/treinaweb-laravel-fundamentos/archive/ab75f5bbedd0549c1a08fc09cbf5e48c71799396.zip) 
 Aula 09 | Definindo tipo de retorno e documentando nosso controller | 26 - Definindo tipo de retorno e documentando | [Download](https://github.com/treinaweb/treinaweb-laravel-fundamentos/archive/bdbdac95f73a2b7560ea7e60eb7108b05160b808.zip) 
-Aula 09 | Resource Controller | 27 - Resource Controller | [Download](https://github.com/treinaweb/treinaweb-laravel-fundamentos/archive/675535f72d6ba676e6b87a364d89760d49f6a80b.zip) 
+Aula 09 | Resource Controller | 27 - Resource Controller | [Download](https://github.com/treinaweb/treinaweb-laravel-fundamentos/archive/675535f72d6ba676e6b87a364d89760d49f6a80b.zip)
